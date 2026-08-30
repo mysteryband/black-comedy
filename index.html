@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BLACK COMEDY 实验摇滚乐队官方档案与 Aether City 城市记录。">
+  <title>BLACK COMEDY — Aether City</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="site-shell mode-band" id="home" data-router>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="identity" href="#home" aria-label="BLACKCOMEDY home">
+        <span class="identity-logo image-frame"><img src="assets/logo/band-logo.png" alt="BLACKCOMEDY 乐队徽标" data-fallback-name="assets/logo/band-logo.png"><small class="missing-image" aria-live="polite"></small></span>
+        <strong data-network-title>BLACKCOMEDY</strong><span data-network-subtitle>EXPERIMENTAL ROCK UNIT</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#band" data-route="band" class="current">BAND</a><a href="#music" data-route="music">MUSIC</a><a href="#live" data-route="live">LIVE</a><a href="#aether-city" data-route="city">AETHER CITY</a><a href="#archive" data-route="archive">ARCHIVE</a>
+      </nav>
+      <div class="transmission"><i></i><span data-network-status>TRANSMISSION 08.21</span><small data-network-channel>RING VALLEY FREQUENCY</small></div>
+    </header>
+
+    <section class="album-view route-view" id="music" data-view="music" aria-labelledby="album-title">
+      <div class="album-shell">
+        <div class="album-cover image-frame">
+          <img src="assets/logo/album-black comedy.png" alt="BLACK COMEDY 专辑封面">
+          <span>BC // LP-01</span>
+        </div>
+        <div class="album-information">
+          <p class="eyebrow">AUDIO ARCHIVE / FULL-LENGTH RECORD</p>
+          <h1 id="album-title">BLACK<br>COMEDY</h1>
+          <p class="album-credit">EXPERIMENTAL ROCK UNIT</p>
+          <p class="album-description">选择曲目后，通过下方终端播放。</p>
+          <div class="album-player">
+            <div class="now-playing"><span>NOW TRANSMITTING</span><strong data-audio-title>SELECT A TRACK</strong></div>
+            <audio controls preload="metadata" data-audio-player aria-label="专辑音乐播放器"></audio>
+            <p class="audio-status" data-audio-status>STANDBY / AUDIO CHANNEL READY</p>
+          </div>
+        </div>
+        <ol class="track-list" aria-label="Aether City 曲目列表">
+          <li><button type="button" data-audio-src="assets/audio/01-ring-valley.mp3" data-audio-name="RING VALLEY"><span>01</span><strong>RING VALLEY</strong><small>04:12</small><i>PLAY</i></button></li>
+          <li><button type="button" data-audio-src="assets/audio/02-grey-academy.mp3" data-audio-name="GREY ACADEMY"><span>02</span><strong>GREY ACADEMY</strong><small>03:48</small><i>PLAY</i></button></li>
+          <li><button type="button" data-audio-src="assets/audio/03-liquid-ore.mp3" data-audio-name="LIQUID ORE"><span>03</span><strong>LIQUID ORE</strong><small>05:06</small><i>PLAY</i></button></li>
+          <li><button type="button" data-audio-src="assets/audio/04-no-clean-signal.mp3" data-audio-name="NO CLEAN SIGNAL"><span>04</span><strong>NO CLEAN SIGNAL</strong><small>04:34</small><i>PLAY</i></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="simple-view route-view" id="live" data-view="live" aria-labelledby="live-title">
+      <div class="simple-terminal"><p class="eyebrow">BLACKCOMEDY / LIVE SIGNAL</p><h1 id="live-title">LIVE</h1><div class="terminal-placeholder"><strong>NO ACTIVE TRANSMISSION</strong><span>LIVE RECORDS WILL APPEAR HERE.</span></div></div>
+    </section>
+
+    <section class="archive-view route-view" id="archive" data-view="archive" aria-labelledby="archive-title">
+      <div class="archive-terminal"><p class="eyebrow">SSB ARCHIVE / RESTRICTED ACCESS</p><h1 id="archive-title">CLASSIFIED<br>RECORD</h1><div class="archive-lock"><span>ACCESS RESTRICTED</span><strong>RECORD UNAVAILABLE</strong></div></div>
+    </section>
+
+    <div class="workspace route-view" data-view="workspace">
+      <aside class="left-index" aria-label="Entity and territory index">
+        <section class="index-section" id="signals">
+          <p class="eyebrow">01 / ENTITY INDEX</p><h2>BAND MEMBERS</h2>
+          <div class="member-list" id="members">
+            <button class="member-entry" type="button" data-record-trigger="member" data-record-id="ENT-01/C" data-record-name="BLACK CAT" data-record-status="TRACE INCOMPLETE" data-record-access="LEVEL 03" data-record-note="黑色的身子，金黄的眼瞳。绝无仅有的小猫主唱，拥有一批狂热粉丝。此猫自封喵喵大王，天天嚷嚷着要占领地球，但谁会和一只可卡星生物认真呢。" data-record-instrument="VOCAL" data-record-signal="BLACK CAT" data-record-image="assets/members/black-cat.png" aria-pressed="false" aria-label="打开 BLACK CAT 成员档案"><span class="member-number">01</span><span class="member-totem image-frame"><img src="assets/symbols/black-cat.png" alt="黑猫图腾" data-fallback-name="assets/symbols/black-cat.png"><small class="missing-image"></small></span><span class="member-cg image-frame"><img class="member-portrait" src="assets/members/black-cat.png" alt="黑猫 CG" data-fallback-name="assets/members/black-cat.png"><small class="missing-image"></small></span><span class="member-copy"><strong>BLACK CAT</strong><small>VOCAL / BLACK CAT</small></span><span class="entry-state">○</span></button>
+            <button class="member-entry" type="button" data-record-trigger="member" data-record-id="ENT-02/O" data-record-name="SUGAR" data-record-status="FIELD ACTIVE" data-record-access="LEVEL 02" data-record-note="校内记录良好。拥有无可挑剔的时尚品味，酷爱饰品所以路过她很可能听到金属碰撞声。为她而来的人很多，她的舞台效果和吉他技巧不会令任何人失望。" data-record-instrument="GUITAR" data-record-signal="LIQUID ORE" data-record-image="assets/members/guitarist.png" aria-pressed="false" aria-label="打开 SUGAR 成员档案"><span class="member-number">02</span><span class="member-totem image-frame"><img src="assets/symbols/liquid-ore.png" alt="内部流淌金属液体的矿石图腾" data-fallback-name="assets/symbols/liquid-ore.png"><small class="missing-image"></small></span><span class="member-cg image-frame"><img class="member-portrait" src="assets/members/guitarist.png" alt="吉他手 CG" data-fallback-name="assets/members/guitarist.png"><small class="missing-image"></small></span><span class="member-copy"><strong>SUGAR</strong><small>GUITAR / LIQUID ORE</small></span><span class="entry-state">○</span></button>
+            <button class="member-entry" type="button" data-record-trigger="member" data-record-id="ENT-03/G" data-record-name="GHOST" data-record-status="SIGNAL LOCKED" data-record-access="LEVEL 03" data-record-note="寡言，习惯独自行动，没有人见过他的家人。被他盯久了通常不会让人觉得高兴。有人说在黑市见过他，还有人说他已经是犯罪分子的一员。" data-record-instrument="BASS" data-record-signal="GRAMMA GRASS" data-record-image="assets/members/bassist.png" aria-pressed="false" aria-label="打开 GHOST 成员档案"><span class="member-number">03</span><span class="member-totem image-frame"><img src="assets/symbols/gramma.png" alt="格兰马草图腾" data-fallback-name="assets/symbols/gramma.png"><small class="missing-image"></small></span><span class="member-cg image-frame"><img class="member-portrait" src="assets/members/bassist.png" alt="贝斯手 CG" data-fallback-name="assets/members/bassist.png"><small class="missing-image"></small></span><span class="member-copy"><strong>GHOST</strong><small>BASS / GRAMMA GRASS</small></span><span class="entry-state">○</span></button>
+            <button class="member-entry" type="button" data-record-trigger="member" data-record-id="ENT-04/D" data-record-name="SEREN" data-record-status="UNDER OBSERVATION" data-record-access="LEVEL 04" data-record-note="海外转入，家境优渥，运气很好——至少认识他的人大多这么认为。喜欢昂贵的东西、廉价的地狱笑话，以及把鼓敲得像明天不用上课。不知为何看起来却有一些忧郁。" data-record-instrument="DRUMS" data-record-signal="DREAM CATCHER" data-record-image="assets/members/drummer.png" aria-pressed="false" aria-label="打开 SEREN 成员档案"><span class="member-number">04</span><span class="member-totem image-frame"><img src="assets/symbols/dreamcatcher.png" alt="捕梦网图腾" data-fallback-name="assets/symbols/dreamcatcher.png"><small class="missing-image"></small></span><span class="member-cg image-frame"><img class="member-portrait" src="assets/members/drummer.png" alt="鼓手 CG" data-fallback-name="assets/members/drummer.png"><small class="missing-image"></small></span><span class="member-copy"><strong>SEREN</strong><small>DRUMS / DREAM CATCHER</small></span><span class="entry-state">○</span></button>
+          </div>
+        </section>
+        <section class="index-section territory-index">
+          <p class="eyebrow">02 / TERRITORY SCAN</p><h2>AETHER CITY</h2>
+          <div class="location-list">
+            <button type="button" data-record-trigger="location" data-record-id="AC-01/W" data-record-name="WHITE ACADEMY" data-record-status="ACTIVE / QUIET" data-record-access="LEVEL 02" data-record-note="每周一清晨，校舍外墙都会比前一日更白。维护记录中没有相关工单。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>01</span>WHITE ACADEMY</button>
+            <button class="selected" type="button" data-record-trigger="location" data-record-id="AC-02/G" data-record-name="GREY ACADEMY" data-record-status="SIGNAL UNSTABLE" data-record-access="LEVEL 03" data-record-note="中央广播偶尔播放一段不存在于课程表中的点名。学生被要求不要回应。" data-record-image="assets/city-surveillance.png" aria-pressed="true"><span>02</span>GREY ACADEMY</button>
+            <button type="button" data-record-trigger="location" data-record-id="AC-03/B" data-record-name="BLACK ACADEMY" data-record-status="PARTIALLY SEALED" data-record-access="LEVEL 04" data-record-note="西南侧地下楼层比建筑许可多出两层。旧电梯仍会在负三层停靠。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>03</span>BLACK ACADEMY</button>
+            <button type="button" data-record-trigger="location" data-record-id="GV-00/H" data-record-name="GOVERNMENT HALL" data-record-status="CIVIC CORE ACTIVE" data-record-access="LEVEL 03" data-record-note="政府厅位于环谷正中心。所有官方地图都以大厅穹顶为零点，但建筑内部的走廊长度每天都会发生细微变化。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>04</span>GOVERNMENT HALL</button>
+            <button type="button" data-record-trigger="location" data-record-id="HY-09/D" data-record-name="DARK LAKE" data-record-status="LIGHT ABSORPTION" data-record-access="LEVEL 02" data-record-note="湖水会吸收照向水面的光，只在无月夜反射城市轮廓。湖岸附近的录音通常缺失最后七秒。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>05</span>DARK LAKE</button>
+            <button type="button" data-record-trigger="location" data-record-id="AC-04/P" data-record-name="PREP ACADEMY" data-record-status="ACTIVE" data-record-access="LEVEL 01" data-record-note="基础教育区记录。更多资料尚未公开。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>06</span>PREP ACADEMY</button>
+            <button type="button" data-record-trigger="location" data-record-id="DT-04/S" data-record-name="SHOPPING DISTRICT" data-record-status="OPEN" data-record-access="PUBLIC" data-record-note="主要商业街区。当前记录仅开放基础交通信息。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>07</span>SHOPPING DISTRICT</button>
+            <button type="button" data-record-trigger="location" data-record-id="DT-05/F" data-record-name="FOOD TOWN" data-record-status="OPEN" data-record-access="PUBLIC" data-record-note="餐饮与夜间营业区域。详细商户记录暂未建立。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>08</span>FOOD TOWN</button>
+            <button type="button" data-record-trigger="location" data-record-id="ST-12/M" data-record-name="MARKET STREET" data-record-status="ACTIVE" data-record-access="PUBLIC" data-record-note="连接商业区与黑市外围的街道。当前记录可用。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>09</span>MARKET STREET</button>
+            <button type="button" data-record-trigger="location" data-record-id="TR-19/X" data-record-name="BLACK MARKET" data-record-status="LOCATION DRIFT" data-record-access="LEVEL 05" data-record-note="市场只在废弃高架桥下出现。摊位接受记忆、旧磁带和无法辨认的硬币。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>10</span>BLACK MARKET</button>
+            <button type="button" data-record-trigger="location" data-record-id="SP-11/A" data-record-name="ALIEN QUARTER" data-record-status="COEXISTENCE ZONE" data-record-access="LEVEL 02" data-record-note="四种语言共用一套街道标识。夜间亮起的窗户数量总比登记住户多一个。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>11</span>ALIEN QUARTER</button>
+            <button type="button" data-record-trigger="location" data-record-id="RZ-00/NULL" data-record-name="DANGER ZONE" data-record-status="NO CURRENT MAP" data-record-access="REDACTED" data-record-note="边界会在停电后移动。若路标指向来路，请继续前进，不要尝试校正方向。" data-record-image="assets/city-surveillance.png" aria-pressed="false"><span>12</span>DANGER ZONE</button>
+          </div>
+        </section>
+        <p class="side-status">SYS / ONLINE<br>12 RECORDS INDEXED</p>
+      </aside>
+
+      <section class="band-column" aria-labelledby="band-overview-title">
+        <header class="band-overview-header"><div class="band-title-block"><p class="eyebrow">BLACKCOMEDY / BAND RECORD</p><h1 id="band-overview-title">BLACK<br>COMEDY</h1><p class="band-title-credit">EXPERIMENTAL ROCK UNIT · AETHER CITY</p></div></header>
+        <div class="band-overview-body"><img src="assets/logo/band-logo.png" alt="BLACKCOMEDY Logo"><div><span>ACTIVE SIGNALS / 04</span><p>来自 AETHER CITY 的实验摇滚乐队。选择左侧成员查看 MEMBER RECORD。</p><a href="#aether-city" data-route="city">OPEN AETHER CITY NETWORK →</a></div></div>
+      </section>
+
+      <section class="map-column" aria-labelledby="map-title">
+        <header class="map-header"><div class="city-title-block"><p class="eyebrow">CITY ARCHIVE / TERRITORY SCAN</p><h1 id="map-title">AETHER<br>CITY</h1><p class="city-band-credit">BLACK COMEDY · EXPERIMENTAL ROCK UNIT</p><p class="city-title-description">部分地理信息可能属于其他时间线。</p></div><div class="map-meta"><strong>CRATER SETTLEMENT // MAP REV.14</strong></div></header>
+        <div class="map-frame">
+          <div class="map-status"><span>LIVE TERRAIN FEED</span><b>COORD / 44.02—18.17</b></div>
+          <div class="map-area" aria-label="Aether City abstract interactive map">
+            <div class="scan-line" aria-hidden="true"></div><div class="grid-lines" aria-hidden="true"></div><div class="crater c1" aria-hidden="true"></div><div class="crater c2" aria-hidden="true"></div><div class="river r1" aria-hidden="true"></div><div class="river r2" aria-hidden="true"></div><div class="lake-shape" aria-hidden="true"></div><div class="district d1" aria-hidden="true"></div><div class="district d2" aria-hidden="true"></div><div class="district d3" aria-hidden="true"></div>
+            <span class="north">N<br>↑</span><span class="scale">0 —— 2.1 —— 4.2 KM</span><span class="map-code code-a">SECTOR 03</span><span class="map-code code-b">RING VALLEY / INNER CRATER</span>
+            <button type="button" class="map-point academy white" style="left:50%;top:16%" data-record-trigger="location" data-record-id="AC-01/W" data-record-name="WHITE ACADEMY" data-record-status="ACTIVE / QUIET" data-record-access="LEVEL 02" data-record-note="每周一清晨，校舍外墙都会比前一日更白。维护记录中没有相关工单。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 WHITE ACADEMY 档案"><b class="region-mark mark-white-academy" aria-hidden="true"><i></i><em></em><u></u></b><span>WHITE ACADEMY</span></button>
+            <button type="button" class="map-point academy grey active" style="left:70%;top:67%" data-record-trigger="location" data-record-id="AC-02/G" data-record-name="GREY ACADEMY" data-record-status="SIGNAL UNSTABLE" data-record-access="LEVEL 03" data-record-note="中央广播偶尔播放一段不存在于课程表中的点名。学生被要求不要回应。" data-record-image="assets/city-surveillance.png" aria-pressed="true" aria-label="打开 GREY ACADEMY 档案"><b class="region-mark mark-grey-academy" aria-hidden="true"><i></i><em></em><u></u></b><span>GREY ACADEMY</span></button>
+            <button type="button" class="map-point academy black" style="left:30%;top:72%" data-record-trigger="location" data-record-id="AC-03/B" data-record-name="BLACK ACADEMY" data-record-status="PARTIALLY SEALED" data-record-access="LEVEL 04" data-record-note="西南侧地下楼层比建筑许可多出两层。旧电梯仍会在负三层停靠。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 BLACK ACADEMY 档案"><b class="region-mark mark-black-academy" aria-hidden="true"><i></i><em></em><u></u></b><span>BLACK ACADEMY</span></button>
+            <button type="button" class="map-point government" style="left:50%;top:48%" data-record-trigger="location" data-record-id="GV-00/H" data-record-name="GOVERNMENT HALL" data-record-status="CIVIC CORE ACTIVE" data-record-access="LEVEL 03" data-record-note="政府厅位于环谷正中心。所有官方地图都以大厅穹顶为零点，但建筑内部的走廊长度每天都会发生细微变化。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 GOVERNMENT HALL 档案"><b class="region-mark mark-government" aria-hidden="true"><i></i><em></em><u></u></b><span>GOVERNMENT HALL</span></button>
+            <button type="button" class="map-point dark-lake" style="left:38%;top:32%" data-record-trigger="location" data-record-id="HY-09/D" data-record-name="DARK LAKE" data-record-status="LIGHT ABSORPTION" data-record-access="LEVEL 02" data-record-note="湖水会吸收照向水面的光，只在无月夜反射城市轮廓。湖岸附近的录音通常缺失最后七秒。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 DARK LAKE 档案"><b class="region-mark mark-dark-lake" aria-hidden="true"><i></i><em></em><u></u></b><span>DARK LAKE</span></button>
+            <button type="button" class="map-point prep" style="left:61%;top:22%" data-record-trigger="location" data-record-id="AC-04/P" data-record-name="PREP ACADEMY" data-record-status="ACTIVE" data-record-access="LEVEL 01" data-record-note="基础教育区记录。更多资料尚未公开。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 PREP ACADEMY 档案"><b class="region-mark mark-prep" aria-hidden="true"><i></i><em></em><u></u></b><span>PREP ACADEMY</span></button>
+            <button type="button" class="map-point shopping" style="left:72%;top:29%" data-record-trigger="location" data-record-id="DT-04/S" data-record-name="SHOPPING DISTRICT" data-record-status="OPEN" data-record-access="PUBLIC" data-record-note="主要商业街区。当前记录仅开放基础交通信息。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 SHOPPING DISTRICT 档案"><b class="region-mark mark-shopping" aria-hidden="true"><i></i><em></em><u></u></b><span>SHOPPING DISTRICT</span></button>
+            <button type="button" class="map-point food" style="left:65%;top:46%" data-record-trigger="location" data-record-id="DT-05/F" data-record-name="FOOD TOWN" data-record-status="OPEN" data-record-access="PUBLIC" data-record-note="餐饮与夜间营业区域。详细商户记录暂未建立。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 FOOD TOWN 档案"><b class="region-mark mark-food" aria-hidden="true"><i></i><em></em><u></u></b><span>FOOD TOWN</span></button>
+            <button type="button" class="map-point market-street" style="left:76%;top:55%" data-record-trigger="location" data-record-id="ST-12/M" data-record-name="MARKET STREET" data-record-status="ACTIVE" data-record-access="PUBLIC" data-record-note="连接商业区与黑市外围的街道。当前记录可用。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 MARKET STREET 档案"><b class="region-mark mark-street" aria-hidden="true"><i></i><em></em><u></u></b><span>MARKET STREET</span></button>
+            <button type="button" class="map-point market warning" style="left:82%;top:43%" data-record-trigger="location" data-record-id="TR-19/X" data-record-name="BLACK MARKET" data-record-status="LOCATION DRIFT" data-record-access="LEVEL 05" data-record-note="市场只在废弃高架桥下出现。摊位接受记忆、旧磁带和无法辨认的硬币。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 BLACK MARKET 档案"><b class="region-mark mark-market" aria-hidden="true"><i></i><em></em><u></u></b><span>BLACK MARKET</span></button>
+            <button type="button" class="map-point alien" style="left:17%;top:42%" data-record-trigger="location" data-record-id="SP-11/A" data-record-name="ALIEN QUARTER" data-record-status="COEXISTENCE ZONE" data-record-access="LEVEL 02" data-record-note="四种语言共用一套街道标识。夜间亮起的窗户数量总比登记住户多一个。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 ALIEN QUARTER 档案"><b class="region-mark mark-alien" aria-hidden="true"><i></i><em></em><u></u></b><span>ALIEN QUARTER</span></button>
+            <button type="button" class="map-point danger warning" style="left:55%;top:85%" data-record-trigger="location" data-record-id="RZ-00/NULL" data-record-name="DANGER ZONE" data-record-status="NO CURRENT MAP" data-record-access="REDACTED" data-record-note="边界会在停电后移动。若路标指向来路，请继续前进，不要尝试校正方向。" data-record-image="assets/city-surveillance.png" aria-pressed="false" aria-label="打开 DANGER ZONE 档案"><b class="region-mark mark-danger" aria-hidden="true"><i></i><em></em><u></u></b><span>DANGER ZONE</span></button>
+          </div>
+          <div class="map-footer"><span>ZOOM / 041%</span><span>SIGNAL: DEGRADED</span><span>SSB MAP ENGINE</span></div>
+        </div>
+      </section>
+
+      <aside class="record-column" aria-live="polite" data-record-panel>
+        <div class="record-top"><span>SSB // RESTRICTED ARCHIVE</span><b>● LIVE</b></div>
+        <div class="record-heading"><p class="eyebrow" data-record-value-kind>LOCATION RECORD</p><h2 data-record-value-title>GREY ACADEMY</h2><span class="stamp" data-record-value-stamp>SIGNAL UNSTABLE</span></div>
+        <div class="access-indicator ready" role="status" data-access-indicator><i></i><span>SIGNAL ACQUIRED</span></div>
+        <div class="surveillance image-frame" aria-label="Surveillance image unavailable" data-surveillance><img data-record-image src="assets/city-surveillance.png" alt="" data-fallback-name="assets/city-surveillance.png"><span data-surveillance-label>CAM 02 / NO VISUAL</span><strong data-surveillance-value>SIGNAL LOST</strong><small data-record-value-frame>FRAME AC-02/G</small><small class="missing-image" aria-live="polite"></small></div>
+        <dl class="record-data"><div class="member-only"><dt>INSTRUMENT</dt><dd data-record-value-instrument>—</dd></div><div class="member-only"><dt>SYMBOL</dt><dd data-record-value-signal>—</dd></div><div><dt>FILE ID</dt><dd data-record-value-file>AC-02/G</dd></div><div><dt>STATUS</dt><dd data-record-value-status>SIGNAL UNSTABLE</dd></div><div><dt>ACCESS LEVEL</dt><dd data-record-value-access>LEVEL 03</dd></div></dl>
+        <div class="record-links" data-record-links hidden><span data-record-link-label>ASSOCIATED RECORD</span><a href="#" data-record-link></a></div>
+        <div class="recovered-note"><span>FRAGMENT / RECOVERED NOTE</span><p data-record-value-note>中央广播偶尔播放一段不存在于课程表中的点名。学生被要求不要回应。</p></div>
+        <div class="redacted"><span>REDACTED</span><i></i><i></i><i></i></div><div class="barcode">|||| ||| || ||||| | |||| |||</div>
+      </aside>
+    </div>
+    <footer id="about"><span>BLACKCOMEDY © UNKNOWN YEAR</span><div class="footer-totems" aria-label="The four signals"><span class="totem totem-grass" aria-hidden="true"><i></i><b></b><em></em></span><span class="totem totem-dream" aria-hidden="true"><i></i><b></b><em></em></span><span class="totem totem-ore" aria-hidden="true"><i></i><b></b><em></em></span><span class="totem totem-cat" aria-hidden="true"><i></i><b></b><em></em></span></div><span>NO CLEAN SIGNAL / NO FINAL VERSION</span></footer>
+  </main>
+</body>
+</html>
