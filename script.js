@@ -9,21 +9,23 @@
   const networkSubtitle = document.querySelector("[data-network-subtitle]");
   const networkStatus = document.querySelector("[data-network-status]");
   const networkChannel = document.querySelector("[data-network-channel]");
+  const siteType = document.body.dataset.site || "band";
 
   // Edit these mappings when a member becomes associated with a different city record.
   const memberLocationLinks = {
-    "ENT-01/C": { id: "AC-03/B", name: "BLACK ACADEMY" },
+    "ENT-01/C": { id: "TR-19/X", name: "BLACK MARKET" },
     "ENT-02/O": { id: "AC-01/W", name: "WHITE ACADEMY" },
-    "ENT-03/G": { id: "TR-19/X", name: "BLACK MARKET" },
-    "ENT-04/D": { id: "AC-02/G", name: "GREY ACADEMY" },
+    "ENT-03/G": { id: "AC-02/G", name: "GREY ACADEMY" },
+    "ENT-04/D": { id: "AC-05/GL", name: "VESPER ACADEMY" },
   };
 
+  const memberNames = { "ENT-01/C": "BLACK CAT", "ENT-02/O": "SUGAR", "ENT-03/G": "GHOST", "ENT-04/D": "SEREN" };
   const locationMemberLinks = Object.fromEntries(
     Object.entries(memberLocationLinks).map(([memberId, location]) => [
       location.id,
       {
         id: memberId,
-        name: document.querySelector(`[data-record-trigger="member"][data-record-id="${memberId}"]`)?.dataset.recordName || "MEMBER RECORD",
+        name: memberNames[memberId] || "MEMBER RECORD",
       },
     ]),
   );
@@ -38,11 +40,14 @@
   };
 
   function parseRoute() {
+    if (siteType === "city" || siteType === "archive") {
+      return { route: siteType, params: new URLSearchParams(window.location.search) };
+    }
     const rawHash = window.location.hash.slice(1) || "band";
     const [rawRoute, rawQuery = ""] = rawHash.split("?");
     const aliases = { home: "band", album: "music", "aether-city": "city" };
     const route = aliases[rawRoute] || rawRoute;
-    const allowed = new Set(["band", "music", "live", "city", "archive"]);
+    const allowed = new Set(["band", "music", "live"]);
     return {
       route: allowed.has(route) ? route : "band",
       params: new URLSearchParams(rawQuery),
@@ -100,8 +105,8 @@
     if (label) label.textContent = isMember ? "ASSOCIATED LOCATION" : "KNOWN SIGNALS: 01 / ASSOCIATED RECORD";
     link.textContent = relation.name;
     link.href = isMember
-      ? `#aether-city?location=${encodeURIComponent(relation.id)}`
-      : `#band?member=${encodeURIComponent(relation.id)}`;
+      ? `aether-city.html?location=${encodeURIComponent(relation.id)}`
+      : `index.html#band?member=${encodeURIComponent(relation.id)}`;
   }
 
   function showRecord(trigger, updateAddress = true) {
@@ -133,9 +138,11 @@
     }
 
     if (updateAddress) {
-      const route = isMember ? "band" : "aether-city";
-      const key = isMember ? "member" : "location";
-      window.history.replaceState(null, "", `#${route}?${key}=${encodeURIComponent(trigger.dataset.recordId || "")}`);
+      if (isMember) {
+        window.history.replaceState(null, "", `#band?member=${encodeURIComponent(trigger.dataset.recordId || "")}`);
+      } else {
+        window.history.replaceState(null, "", `?location=${encodeURIComponent(trigger.dataset.recordId || "")}`);
+      }
     }
 
     if (accessTimer) window.clearTimeout(accessTimer);
